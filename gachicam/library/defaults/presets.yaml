@@ -1,0 +1,135 @@
+schema_version: 1
+machines:
+  W1:
+    milling:
+    - slot: 157
+      material: DSP
+      feed_first: 12
+      feed_finish: 18
+    - slot: 157
+      material: MDF
+      feed_first: 12
+      feed_finish: 18
+    - slot: 157
+      material: HDF
+      feed_first: 12
+      feed_finish: 18
+    - slot: 157
+      material: ANY
+      feed_first: 12
+      feed_finish: 18
+    drilling: []
+    lead_in:
+      strategy: contour_extension
+      length_factor: 3.0
+    lead_out:
+      strategy: contour_extension
+      length_factor: 3.0
+  W5:
+    milling:
+    - slot: 1
+      material: DSP
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    - slot: 4
+      material: MDF
+      speed: 22000
+      feed: 20000
+      plunge: 2000
+    - slot: 4
+      material: HDF
+      speed: 22000
+      feed: 20000
+      plunge: 2000
+    - slot: 5
+      material: ANY
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    - slot: 8
+      material: ANY
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    - slot: 10
+      material: ANY
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    drilling:
+    - diameter: 4.0
+      speed: 8000
+      feed: 3000
+    - diameter: 5.0
+      speed: 8000
+      feed: 3000
+    - diameter: 6.0
+      speed: 8000
+      feed: 3000
+    - diameter: 7.0
+      speed: 8000
+      feed: 3000
+    - diameter: 8.0
+      speed: 8000
+      feed: 8000
+    - diameter: 9.0
+      speed: 8000
+      feed: 8000
+    - diameter: 10.0
+      speed: 8000
+      feed: 3000
+    - diameter: 12.0
+      speed: 8000
+      feed: 3000
+    - diameter: 25.0
+      speed: 8000
+      feed: 3000
+    lead_in:
+      strategy: contour_extension
+      length_factor: 3.0
+    lead_out:
+      strategy: contour_extension
+      length_factor: 3.0
+  W3:
+    milling:
+    - slot: 1
+      material: ANY
+      speed: 22000
+      feed: 18000
+      plunge: 2000
+    drilling: []
+    lead_in:
+      strategy: contour_extension
+      length_factor: 3.0
+    lead_out:
+      strategy: contour_extension
+      length_factor: 3.0
+  W4:
+    milling:
+    - slot: 1
+      material: ANY
+      speed: 22000
+      feed: 18000
+      plunge: 2000
+    drilling: []
+    lead_in:
+      strategy: contour_extension
+      length_factor: 3.0
+    lead_out:
+      strategy: contour_extension
+      length_factor: 3.0
+  W6:
+    milling:
+    - slot: 1
+      material: ANY
+      speed: 22000
+      feed: 18000
+      plunge: 2000
+    drilling: []
+    lead_in:
+      strategy: contour_extension
+      length_factor: 3.0
+    lead_out:
+      strategy: contour_extension
+      length_factor: 3.0

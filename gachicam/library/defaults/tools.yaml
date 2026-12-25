@@ -1,0 +1,75 @@
+schema_version: 1
+machines:
+  W1:
+    mills:
+    - slot: 157
+      diameter: 12.0
+      materials:
+      - DSP
+      - MDF
+      - HDF
+      - ANY
+    drills: []
+  W5:
+    mills:
+    - slot: 1
+      diameter: 12.0
+      materials:
+      - DSP
+    - slot: 4
+      diameter: 12.0
+      materials:
+      - MDF
+      - HDF
+    - slot: 5
+      diameter: 13.5
+      materials:
+      - ANY
+    - slot: 8
+      diameter: 14.0
+      materials:
+      - ANY
+    - slot: 10
+      diameter: 12.6
+      materials:
+      - ANY
+    drills:
+    - diameter: 4.0
+      slot: 26
+    - diameter: 5.0
+      slot: 23
+    - diameter: 6.0
+      slot: 25
+    - diameter: 7.0
+      slot: 27
+    - diameter: 8.0
+      slot: 21
+    - diameter: 9.0
+      slot: 28
+    - diameter: 10.0
+      slot: 22
+    - diameter: 12.0
+      slot: 31
+    - diameter: 25.0
+      slot: 29
+  W3:
+    mills:
+    - slot: 1
+      diameter: 12.0
+      materials:
+      - ANY
+    drills: []
+  W4:
+    mills:
+    - slot: 1
+      diameter: 12.0
+      materials:
+      - ANY
+    drills: []
+  W6:
+    mills:
+    - slot: 1
+      diameter: 12.0
+      materials:
+      - ANY
+    drills: []

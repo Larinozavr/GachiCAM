@@ -1,0 +1,139 @@
+machines:
+  W1:
+    name: Weeke Vantage
+    extension: .mpr
+    family: woodwop
+    coordinates:
+      xy: identity
+      z_zero: material_bottom
+    milling_tools:
+    - slot: 157
+      diameter: 12.0
+      materials:
+      - DSP
+      - MDF
+      - HDF
+      - ANY
+      feed_first: 12
+      feed_finish: 18
+    through_drill_extra: 1.0
+  W3:
+    name: Beaver Optimal Maxi / W3
+    extension: .cnc
+    family: beaver_e6
+    coordinates:
+      xy: rotate_90_cw_fit
+      z_zero: material_top
+    park_xy:
+    - 0
+    - -1900
+    through_drill_extra: 1.0
+    experimental: true
+  W4:
+    name: Beaver Nest / W4
+    extension: .cnc
+    family: beaver_osai_e4
+    coordinates:
+      xy: rotate_90_cw_fit
+      z_zero: material_bottom
+    through_drill_extra: 0.3
+    experimental: true
+  W5:
+    name: Beaver iNest
+    extension: .nc
+    family: gcode_w5
+    comment_prefix: //
+    coordinates:
+      xy: rotate_90_cw_fit
+      z_zero: material_bottom
+    wear_compensation:
+      L: G42
+      R: G41
+      C: G40
+    milling_tools:
+    - slot: 1
+      diameter: 12.0
+      materials:
+      - DSP
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    - slot: 4
+      diameter: 12.0
+      materials:
+      - MDF
+      - HDF
+      speed: 22000
+      feed: 20000
+      plunge: 2000
+    - slot: 5
+      diameter: 13.5
+      materials:
+      - ANY
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    - slot: 8
+      diameter: 14.0
+      materials:
+      - ANY
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    - slot: 10
+      diameter: 12.6
+      materials:
+      - ANY
+      speed: 18000
+      feed: 20000
+      plunge: 3000
+    drill_tools:
+      4.0:
+        slot: 26
+        speed: 8000
+        feed: 3000
+      5.0:
+        slot: 23
+        speed: 8000
+        feed: 3000
+      6.0:
+        slot: 25
+        speed: 8000
+        feed: 3000
+      7.0:
+        slot: 27
+        speed: 8000
+        feed: 3000
+      8.0:
+        slot: 21
+        speed: 8000
+        feed: 8000
+      9.0:
+        slot: 28
+        speed: 8000
+        feed: 8000
+      10.0:
+        slot: 22
+        speed: 8000
+        feed: 3000
+      12.0:
+        slot: 31
+        speed: 8000
+        feed: 3000
+      25.0:
+        slot: 29
+        speed: 8000
+        feed: 3000
+    through_drill_extra: 1.0
+  W6:
+    name: Beaver / W6
+    extension: .cnc
+    family: beaver_e6
+    coordinates:
+      xy: identity
+      z_zero: material_top
+    park_xy:
+    - 2450
+    - 700
+    through_drill_extra: 1.0
+    experimental: true
