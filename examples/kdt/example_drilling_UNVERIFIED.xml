@@ -1,0 +1,61 @@
+<KDTPanelFormat>
+ <PANEL>
+  <CoordinateSystem>3</CoordinateSystem>
+  <PanelLength>420</PanelLength>
+  <PanelWidth>180</PanelWidth>
+  <PanelThickness>16</PanelThickness>
+  <PanelName>example_drilling</PanelName>
+  <PanelOrderName />
+  <PanelMaterial>DSP</PanelMaterial>
+  <PanelTexture>0</PanelTexture>
+  <PanelQuantity>1</PanelQuantity>
+  <Inch>0</Inch>
+  <Params>
+   <Param Key="L" Value="420" Comment="Длина заготовки" />
+   <Param Key="W" Value="180" Comment="Ширина заготовки" />
+   <Param Key="T" Value="16" Comment="Толщина заготовки" />
+  </Params>
+ </PANEL>
+ <CAD>
+  <TypeNo>1</TypeNo>
+  <TypeName>Vertical Hole</TypeName>
+  <HoleType>0</HoleType>
+  <X1>50</X1>
+  <Y1>40</Y1>
+  <Depth>10</Depth>
+  <Diameter>5</Diameter>
+  <Enable>1</Enable>
+ </CAD>
+ <CAD>
+  <TypeNo>8</TypeNo>
+  <TypeName>Back Vertical Hole</TypeName>
+  <HoleType>0</HoleType>
+  <X1>370</X1>
+  <Y1>140</Y1>
+  <Depth>6</Depth>
+  <Diameter>8</Diameter>
+  <Enable>1</Enable>
+ </CAD>
+ <CAD>
+  <TypeNo>1</TypeNo>
+  <TypeName>Vertical Hole</TypeName>
+  <HoleType>0</HoleType>
+  <X1>210</X1>
+  <Y1>90</Y1>
+  <Depth>17</Depth>
+  <Diameter>10</Diameter>
+  <Enable>1</Enable>
+ </CAD>
+ <CAD>
+  <TypeNo>2</TypeNo>
+  <TypeName>Horizontal Hole</TypeName>
+  <HoleType>0</HoleType>
+  <X1>0</X1>
+  <Y1>90</Y1>
+  <Z1>8</Z1>
+  <Quadrant>2</Quadrant>
+  <Depth>38</Depth>
+  <Diameter>5</Diameter>
+  <Enable>1</Enable>
+ </CAD>
+</KDTPanelFormat>
